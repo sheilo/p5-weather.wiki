@@ -1,6 +1,7 @@
 # Why this project?
 
 * To practice web app design skills
+* To actually prove that I can use js and plugins and combine them with actual design
 
 # What is different about this weather app?
 
