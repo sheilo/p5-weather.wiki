@@ -6,6 +6,8 @@
 
 * Easy to navigate day to day
 * What kind of drink to have for that weather
+* Favorite weather - Overcast, rainy
+* Anything higher than 65 degrees - sunny theme
 
 # Research w/ pros/cons of each
 
